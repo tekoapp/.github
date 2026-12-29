@@ -17,9 +17,9 @@
 
 | Repositorio | Qué hace | Tecnologías |
 | --- | --- | --- |
-| ⚙️ [TekoApp-Backend](https://github.com/josepanz/TekoApp-Backend) | API central: cuentas, servicios, ubicación, pagos y calificaciones | NestJS, Prisma, PostgreSQL, MongoDB, Redis |
-| 🖥️ [TekoApp-Frontend-Web](https://github.com/josepanz/TekoApp-Frontend-Web) | Portal web para clientes y profesionales | Next.js, React, Tailwind, shadcn/ui |
-| 📱 [TekoApp-Frontend-Mobile](https://github.com/josepanz/TekoApp-Frontend-Mobile) | App para clientes y profesionales, en Android y iOS | Flutter, Riverpod |
+| ⚙️ [TekoApp-Backend](https://github.com/tekoapp/TekoApp-Backend) | API central: cuentas, servicios, ubicación, pagos y calificaciones | NestJS, Prisma, PostgreSQL, MongoDB, Redis |
+| 🖥️ [TekoApp-Frontend-Web](https://github.com/tekoapp/TekoApp-Frontend-Web) | Portal web para clientes y profesionales | Next.js, React, Tailwind, shadcn/ui |
+| 📱 [TekoApp-Frontend-Mobile](https://github.com/tekoapp/TekoApp-Frontend-Mobile) | App para clientes y profesionales, en Android y iOS | Flutter, Riverpod |
 | 🗂️ **TekoApp Backoffice** (en construcción) | Sistema interno para los colaboradores de TekoApp: operación, finanzas y catálogos | React, NestJS, [Konnectere](https://github.com/konnectere) |
 
 ## 🗺️ Cómo encajan
@@ -56,6 +56,10 @@ flowchart LR
     class S1,S2,S3,S4,S5,S6 verde
     style Z fill:transparent,stroke:transparent
 ```
+
+## 🔒 Licencia
+
+TekoApp es software propietario: que el código sea visible no autoriza a usarlo, copiarlo ni distribuirlo. Ver el archivo `LICENSE` de cada repositorio.
 
 ## 💡 El nombre
 
