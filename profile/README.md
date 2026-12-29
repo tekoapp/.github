@@ -18,8 +18,9 @@
 | Repositorio | Qué hace | Tecnologías |
 | --- | --- | --- |
 | ⚙️ [TekoApp-Backend](https://github.com/josepanz/TekoApp-Backend) | API central: cuentas, servicios, ubicación, pagos y calificaciones | NestJS, Prisma, PostgreSQL, MongoDB, Redis |
-| 🖥️ [TekoApp-Frontend-Web](https://github.com/josepanz/TekoApp-Frontend-Web) | Portal web para clientes, profesionales y administración | Next.js, React, Tailwind, shadcn/ui |
-| 📱 [TekoApp-Frontend-Mobile](https://github.com/josepanz/TekoApp-Frontend-Mobile) | App para Android y iOS | Flutter, Riverpod |
+| 🖥️ [TekoApp-Frontend-Web](https://github.com/josepanz/TekoApp-Frontend-Web) | Portal web para clientes y profesionales | Next.js, React, Tailwind, shadcn/ui |
+| 📱 [TekoApp-Frontend-Mobile](https://github.com/josepanz/TekoApp-Frontend-Mobile) | App para clientes y profesionales, en Android y iOS | Flutter, Riverpod |
+| 🗂️ **TekoApp Backoffice** (en construcción) | Sistema interno para los colaboradores de TekoApp: operación, finanzas y catálogos | React, NestJS, [Konnectere](https://github.com/konnectere) |
 
 ## 🗺️ Cómo encajan
 
@@ -27,9 +28,10 @@
 flowchart LR
     C["🙋 Clientes y<br/>🔧 profesionales"] --> M["📱 App móvil"]
     C --> W["🖥️ Portal web"]
-    E["👥 Equipo TekoApp"] --> W
+    E["👥 Colaboradores<br/>de TekoApp"] --> B["🗂️ Backoffice"]
     M --> A["⚙️ API"]
     W --> A
+    B --> A
     A --> P[("PostgreSQL<br/>negocio")]
     A --> G[("MongoDB<br/>ubicaciones")]
     A --> R[("Redis<br/>caché")]
@@ -38,7 +40,7 @@ flowchart LR
     classDef verde fill:#d3ecd6,stroke:#1f7a3a,color:#04203a
     classDef turquesa fill:#cdeeed,stroke:#0f7f7c,color:#04203a
     class C,E marino
-    class M,W,A verde
+    class M,W,B,A verde
     class P,G,R turquesa
 ```
 
