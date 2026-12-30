@@ -20,7 +20,20 @@
 | ⚙️ [TekoApp-Backend](https://github.com/tekoapp/TekoApp-Backend) | API central: cuentas, servicios, ubicación, pagos y calificaciones | NestJS, Prisma, PostgreSQL, MongoDB, Redis |
 | 🖥️ [TekoApp-Frontend-Web](https://github.com/tekoapp/TekoApp-Frontend-Web) | Portal web para clientes y profesionales | Next.js, React, Tailwind, shadcn/ui |
 | 📱 [TekoApp-Frontend-Mobile](https://github.com/tekoapp/TekoApp-Frontend-Mobile) | App para clientes y profesionales, en Android y iOS | Flutter, Riverpod |
-| 🗂️ **TekoApp Backoffice** (en construcción) | Sistema interno para los colaboradores de TekoApp: operación, finanzas y catálogos | React, NestJS, [Konnectere](https://github.com/konnectere) |
+| 🗂️ [TekoApp Backoffice](https://github.com/tekoapp/teko-backoffice-shell) (en construcción) | Sistema interno para los colaboradores de TekoApp: operación, finanzas y catálogos | React, NestJS, [Konnectere](https://github.com/konnectere) |
+
+### 🗂️ El backoffice por dentro
+
+Está en construcción: la base ya está y las pantallas de cada área se suman de a poco.
+
+| Repositorio | Qué hace |
+| --- | --- |
+| [teko-backoffice-shell](https://github.com/tekoapp/teko-backoffice-shell) | Aplicación que reúne las áreas, la sesión y el menú |
+| [teko-backoffice-operations-web](https://github.com/tekoapp/teko-backoffice-operations-web) | Área de operación |
+| [teko-backoffice-finance-web](https://github.com/tekoapp/teko-backoffice-finance-web) | Área de finanzas |
+| [teko-backoffice-catalogs-web](https://github.com/tekoapp/teko-backoffice-catalogs-web) | Área de catálogos |
+| [teko-backoffice-auth-bff](https://github.com/tekoapp/teko-backoffice-auth-bff) | Inicio de sesión de los colaboradores |
+| [teko-backoffice-core-bff](https://github.com/tekoapp/teko-backoffice-core-bff) | Conexión entre el backoffice y la API central |
 
 ## 🗺️ Cómo encajan
 
